@@ -1,0 +1,43 @@
+name: Publicar site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:   # permite rodar à mão (útil depois de mudar uma variável)
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Montar o site com as variáveis
+        env:
+          # Cadastre em: Settings > Secrets and variables > Actions > Variables
+          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+          INSTAGRAM_URL: ${{ vars.INSTAGRAM_URL }}
+          REPO_URL: ${{ vars.REPO_URL || format('https://github.com/{0}', github.repository) }}
+          RELEASES_URL: ${{ vars.RELEASES_URL }}
+          DOWNLOAD_BASE_URL: ${{ vars.DOWNLOAD_BASE_URL }}
+          WINDOWS_URL: ${{ vars.WINDOWS_URL }}
+          LINUX_URL: ${{ vars.LINUX_URL }}
+        run: python3 scripts/build.py
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SPIGAA</title>
+  <meta name="description" content="Estudantes do IFSC construindo o aplicativo que o SIGAA nunca teve.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="#topo"><img src="assets/img/logo.svg" alt="SPIGAA" width="36" height="36"> SPIGAA</a>
+      <div class="links">
+        <a href="#dor">Problema</a>
+        <a href="#manifesto">Manifesto</a>
+        <a href="#projeto">O app</a>
+        <a href="#faq">Perguntas</a>
+        <a href="#contato">Contato</a>
+        <a class="btn sm btn-brutal" href="#download">Baixar</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="topo">
+    <div class="wrap">
+      <h1 style="margin-top:22px">O SIGAA<br>te tirou do <mark>sério</mark>?<br>A gente também.</h1>
+      <p class="lead">Cansamos de esperar alguém resolver. Então estamos construindo, nós mesmos, o <b>aplicativo de
+          verdade</b> que o SIGAA nunca teve. Rápido, bonito e feito pra caber no seu bolso.</p>
+    </div>
+  </header>
+
+  <section id="download">
+    <div class="wrap">
+      <h2>Baixe e sinta a diferença</h2>
+      <p style="max-width:640px;color:var(--mute)">Escolha o seu aparelho. É de graça, sem cadastro e sem pegadinha.</p>
+      <div class="grid" style="margin-top:28px">
+        <div class="card dl">
+          <img src="assets/img/os/android.svg" alt="" width="56" height="56">
+          <h3>Android</h3>
+          <div class="dl-actions">
+            <a class="btn" id="dl-android" href="{{DOWNLOAD_BASE_URL}}spigaa-arm64-v8a.apk"
+              data-base="{{DOWNLOAD_BASE_URL}}" target="_blank" rel="noopener">Baixar</a>
+            <button type="button" class="dl-toggle" aria-expanded="false" aria-controls="dl-android-menu" aria-label="Outras versões para Android">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </div>
+          <ul class="dl-menu" id="dl-android-menu" role="menu" hidden>
+            <li role="none"><a role="menuitem" href="{{DOWNLOAD_BASE_URL}}spigaa-arm64-v8a.apk" target="_blank" rel="noopener">Celular novo (a maioria)</a></li>
+            <li role="none"><a role="menuitem" href="{{DOWNLOAD_BASE_URL}}spigaa-armeabi-v7a.apk" target="_blank" rel="noopener">Celular antigo</a></li>
+            <li role="none"><a role="menuitem" href="{{DOWNLOAD_BASE_URL}}spigaa-x86_64.apk" target="_blank" rel="noopener">Emulador ou chromebook</a></li>
+          </ul>
+        </div>
+        <div class="card dl">
+          <img src="assets/img/os/windows.svg" alt="" width="56" height="56">
+          <h3>Windows</h3>
+          <div class="dl-actions">
+            <a class="btn" href="{{WINDOWS_URL}}" target="_blank" rel="noopener">Baixar</a>
+            <button type="button" class="dl-toggle" aria-expanded="false" aria-controls="dl-windows-menu" aria-label="Outras versões para Windows">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </div>
+          <ul class="dl-menu" id="dl-windows-menu" role="menu" hidden>
+            <li role="none"><a role="menuitem" href="{{WINDOWS_URL}}" target="_blank" rel="noopener">Instalador padrão</a></li>
+          </ul>
+        </div>
+        <div class="card dl">
+          <img src="assets/img/os/linux.svg" alt="" width="56" height="56">
+          <h3>Linux</h3>
+          <div class="dl-actions">
+            <a class="btn" href="{{LINUX_URL}}" target="_blank" rel="noopener">Baixar</a>
+            <button type="button" class="dl-toggle" aria-expanded="false" aria-controls="dl-linux-menu" aria-label="Outras versões para Linux">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+          </div>
+          <ul class="dl-menu" id="dl-linux-menu" role="menu" hidden>
+            <li role="none"><a role="menuitem" href="{{LINUX_URL}}" target="_blank" rel="noopener">AppImage</a></li>
+            <li role="none"><a role="menuitem" href="{{LINUX_TARGZ_URL}}" target="_blank" rel="noopener">tar.gz</a></li>
+          </ul>
+        </div>
+        <div class="card dl">
+          <img src="assets/img/os/ios.svg" alt="" width="56" height="56">
+          <h3 style="text-transform:none">iOS / iPadOS</h3>
+          <div class="dl-actions">
+            <a class="btn" href="{{IOS_URL}}" target="_blank" rel="noopener">Baixar</a>
+          </div>
+        </div>
+        <div class="card dl dl-macos">
+          <img src="assets/img/os/macos.svg" alt="" width="64" height="64">
+          <h3 style="text-transform:none">macOS</h3>
+          <div class="dl-actions">
+            <a class="btn" href="{{MAC_URL}}" target="_blank" rel="noopener">Baixar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="dor">
+    <div class="wrap">
+      <h2>Você já passou por isso?</h2>
+      <p style="max-width:620px;color:var(--mute)">Se você estuda no IFSC, provavelmente já viveu várias destas. A gente
+        também.</p>
+      <ul class="pain">
+        <li>Abriu o SIGAA no celular e precisou dar zoom pra acertar um botão minúsculo.</li>
+        <li>Digitou tudo, apertou enviar e apareceu “sessão expirada”.</li>
+        <li>Precisou olhar suas notas e a página demorou tanto que você desistiu.</li>
+        <li>Procurou um aviso do professor e não achou nada, porque estava escondido em três menus.</li>
+        <li>Ficou sem saber quantas faltas ainda podia ter.</li>
+        <li>Perdeu prazo de matrícula porque o sistema caiu bem na hora.</li>
+        <li>Sentiu que ninguém responsável liga pra essa experiência.</li>
+      </ul>
+      <p class="meter">Se você se reconheceu em alguma, esse projeto é pra você.</p>
+    </div>
+  </section>
+
+  <section class="dark" id="manifesto">
+    <div class="wrap">
+      <h2 style="margin-top:20px">Ninguém vai fazer por nós.</h2>
+      <div class="manifesto">
+        <p>Durante anos, estudantes reclamaram. Pediram melhorias, mandaram e-mails, aguentaram. O sistema continuou o
+          mesmo, e o descaso também.</p>
+        <p>Todo dia milhares de pessoas dependem do SIGAA pra saber suas notas, suas faltas, suas aulas. E todo dia são
+          tratadas como se o tempo delas não valesse nada.</p>
+        <p><mark>Cansamos de reclamar. Resolvemos construir.</mark></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projeto">
+    <div class="wrap">
+      <h2>O que a gente está <mark>construindo</mark></h2>
+      <p style="max-width:640px;color:var(--mute)">Um aplicativo feito do zero pro seu dispositivo. Você continua com as
+        mesmas informações de sempre, só que de um jeito que não dá raiva.</p>
+      <div class="grid" style="margin-top:28px">
+        <div class="card"><span class="num">01</span>
+          <h3>Suas notas na hora</h3>
+          <p>Abriu, viu. Sem esperar carregar, sem procurar em menus.</p>
+        </div>
+        <div class="card"><span class="num">02</span>
+          <h3>Faltas sem mistério</h3>
+          <p>Quantas você tem, quantas ainda pode ter. Claro, na cara.</p>
+        </div>
+        <div class="card"><span class="num">03</span>
+          <h3>Horários e aulas</h3>
+          <p>Sua semana organizada, do jeito que deveria ser desde o começo.</p>
+        </div>
+        <div class="card"><span class="num">04</span>
+          <h3>Avisos que aparecem</h3>
+          <p>Recado de professor chegando até você, e não escondido por aí.</p>
+        </div>
+        <div class="card"><span class="num">05</span>
+          <h3>Feito pro celular</h3>
+          <p>Botões grandes, letras legíveis, tudo no polegar.</p>
+        </div>
+        <div class="card"><span class="num">06</span>
+          <h3>Sem enrolação</h3>
+          <p>Poucos toques, resposta rápida e nada de tela confusa.</p>
+        </div>
+        <div class="card wide" style="background:var(--hl);color:var(--hl-ink)"><span class="num"
+            style="color:inherit">07</span>
+          <h3>Widgets na tela inicial</h3>
+          <p style="color:inherit">O app tem widgets com a sua próxima aula, suas faltas e seus avisos, <b>sem nem abrir
+              o aplicativo</b>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como">
+    <div class="wrap">
+      <h2>De estudante <mark>pra estudante</mark></h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Sem dono</h3>
+          <p>Não é de empresa nem de órgão nenhum. É da comunidade, e quem usa também ajuda a decidir.</p>
+        </div>
+        <div class="card">
+          <h3>De graça, sempre</h3>
+          <p>Ninguém paga nada, ninguém vende nada. A missão é tornar a vida de quem estuda no IFSC melhor.</p>
+        </div>
+        <div class="card">
+          <h3>Aberto a todos</h3>
+          <p>Tudo que fazemos pode ser visto, conferido e melhorado por qualquer pessoa. Sem segredos.</p>
+        </div>
+        <div class="card">
+          <h3>Seus dados são seus</h3>
+          <p>Não coletamos dados do seu uso nem informações acadêmicas. Se quiser responder a pesquisa, é opcional e
+            anônima.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>Perguntas frequentes</h2>
+      <details>
+        <summary>Isso é oficial do IFSC?</summary>
+        <p>Não. É um projeto independente, criado por estudantes da graduação. Não temos ligação oficial com a
+          instituição.</p>
+      </details>
+      <details>
+        <summary>Vai substituir o SIGAA?</summary>
+        <p>A ideia é ser uma forma melhor de acessar o que você já usa, num aplicativo feito pra celular.</p>
+      </details>
+      <details>
+        <summary>Quando fica pronto?</summary>
+        <p>Estamos construindo aos poucos, nas horas livres entre uma prova e outra. Quem ajudar acelera tudo.</p>
+      </details>
+      <details>
+        <summary>Quanto custa?</summary>
+        <p>Nada. Nunca vai custar. Fazemos isso pela comunidade.</p>
+      </details>
+      <details>
+        <summary>Não sei nada de tecnologia. Posso ajudar?</summary>
+        <p>Pode e deve. Quem usa o sistema todo dia sabe melhor do que ninguém o que está errado.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="contato" style="text-align:center">
+    <div class="wrap">
+      <h2>Fale com a <mark>gente</mark></h2>
+      <p style="max-width:520px;margin:0 auto 28px">Dúvida, ideia ou vontade de ajudar? Chama a gente.</p>
+      <div class="cta" style="justify-content:center">
+        <a class="btn" href="{{REPO_URL}}" target="_blank" rel="noopener"><img src="assets/img/social/github.svg" alt=""
+            width="18" height="18">GitHub</a>
+        <!-- if:INSTAGRAM_URL --><a class="btn" href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener"><img
+            src="assets/img/social/instagram.svg" alt="" width="18" height="18">Instagram</a><!-- endif -->
+      </div>
+      <p style="margin:32px 0 0">Ou escreva para <a href="mailto:{{CONTACT_EMAIL}}"><b>{{CONTACT_EMAIL}}</b></a></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p>Projeto independente, sem vínculo oficial com o IFSC.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+
+</body>
+
+</html>
