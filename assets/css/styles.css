@@ -20,7 +20,7 @@ mark{background:var(--hl);color:var(--hl-ink);padding:0 .15em}
 p{margin:0 0 1em}
 a{color:inherit}
 nav{border-bottom:2px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px;gap:12px}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px;gap:12px;flex-wrap:wrap}
 .logo{font-family:var(--display);text-transform:uppercase;text-decoration:none;font-size:1.05rem;display:inline-flex;align-items:center;gap:8px}
 .logo span{background:var(--hl);color:var(--hl-ink);padding:0 .25em;margin-left:.2em}
 .btn{display:inline-block;font-family:var(--mono);font-weight:700;text-transform:uppercase;text-decoration:none;background:var(--hl);color:var(--hl-ink);border:2px solid var(--line);padding:13px 22px;box-shadow:5px 5px 0 var(--line);transition:transform .1s,box-shadow .1s;cursor:pointer;font-size:.95rem}
@@ -75,7 +75,6 @@ footer b{color:var(--ink)}
 .dl-menu a:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
 .card.dl{position:relative}
 @media (min-width:700px){.wide{grid-column:span 2}}
-nav .wrap{flex-wrap:wrap}
 nav .btn{order:3}
 .links{display:flex;gap:22px;order:2;flex:1;justify-content:center;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
 .links a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent;white-space:nowrap}
