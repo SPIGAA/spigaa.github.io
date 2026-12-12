@@ -1,17 +1,13 @@
 :root{
-  --bg:#F6EDD8;--bg2:#EDE2C6;--ink:#063E16;--mute:#3E5C45;--line:#063E16;
-  --hl:#EFB41F;--hl-ink:#063E16;--accent:#063E16;
+  --bg:#063E16;--bg2:#0B4D1E;--ink:#F6EDD8;--mute:#B9C7AE;--line:#F6EDD8;
+  --hl:#EFB41F;--hl-ink:#063E16;--accent:#EFB41F;
   --display:"Archivo Black","Arial Black",Impact,"Liberation Sans","DejaVu Sans",sans-serif;
   --mono:"Space Mono",ui-monospace,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;
-  color-scheme:light;
+  color-scheme:dark;
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#063E16;--bg2:#0B4D1E;--ink:#F6EDD8;--mute:#B9C7AE;--line:#F6EDD8;--accent:#EFB41F;color-scheme:dark}
-}
-:root[data-theme="dark"]{--bg:#063E16;--bg2:#0B4D1E;--ink:#F6EDD8;--mute:#B9C7AE;--line:#F6EDD8;--accent:#EFB41F;color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--mono);font-size:16px;line-height:1.6;overflow-x:hidden}
@@ -49,10 +45,6 @@ section{padding:72px 0;border-bottom:2px solid var(--line)}
 .manifesto{font-size:clamp(1.1rem,2.8vw,1.45rem);max-width:760px}
 .manifesto p{margin-bottom:1.2em}
 .num{font-family:var(--display);font-size:2.4rem;color:var(--accent);display:block;margin-bottom:6px}
-.dark{background:var(--ink);color:var(--bg)}
-.dark .btn{border-color:var(--bg);box-shadow:5px 5px 0 var(--bg)}
-.dark .card{background:transparent;border-color:var(--bg)}
-.dark .card p{color:inherit;opacity:.8}
 details{border:2px solid var(--line);margin-bottom:10px;background:var(--bg2)}
 summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none}
 summary::-webkit-details-marker{display:none}
@@ -93,4 +85,3 @@ nav .btn{order:3}
 .links a.btn:hover{transform:none}
 @media (max-width:760px){nav .btn{order:2}.links{order:3;flex-basis:100%;justify-content:flex-start;overflow-x:auto;gap:18px;padding-bottom:4px}}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.dark :focus-visible{outline-color:var(--hl)}
